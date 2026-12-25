@@ -8,7 +8,7 @@ function App() {
         <br></br>
         <a
           className="App-link"
-          href="https://bellKevin.me"
+          href="https://kevinbell.dev"
           target="_blank"
           rel="noopener noreferrer"
         >
